@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cast-In App Wireframe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar" id="topbar">
+        <div class="brand">
+          <div class="brand-mark">C</div>
+          <div>
+            <p class="brand-name">Cast-In</p>
+            <p class="brand-sub">배우와 캐스팅을 연결하다</p>
+          </div>
+        </div>
+
+        <nav class="main-nav" id="main-nav"></nav>
+
+        <div class="topbar-profile" id="topbar-profile"></div>
+      </header>
+
+      <main class="app-main">
+        <section class="content-area" id="content-area">
+          <div class="content-header" id="content-header">
+            <div>
+              <p class="eyebrow" id="screen-kicker"></p>
+              <h1 id="screen-title"></h1>
+              <p class="screen-copy" id="screen-copy"></p>
+            </div>
+            <div class="content-actions" id="content-actions"></div>
+          </div>
+
+          <div id="screen-root"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
